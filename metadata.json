@@ -1,0 +1,6 @@
+{
+  "name": "OctaHUD",
+  "description": "Chytrý automobilový launcher pro rádio Podofo (1024×600) s 3D hologramem Škoda Octavia, GPS a OBD2 HUD telemetrií, ovládáním médií a českou hlasovou AI asistentkou Tessa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

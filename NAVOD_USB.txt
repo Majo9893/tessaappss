@@ -1,0 +1,36 @@
+OCTAHUD — NÁVOD NA INSTALACI PŘES USB FLASH DISK (AUTORÁDIO PODOFO)
+=================================================================
+
+Autorádio Podofo s Androidem nepotřebuje žádný speciální instalační
+program — instaluje přímo standardní soubor s příponou .apk.
+
+1) JAK ZÍSKAT SOUBOR .APK
+   Možnost A (přímo z Google AI Studio):
+   - Otevřete horní menu Nastavení (Settings) v Google AI Studio
+     (ne nastavení uvnitř náhledu aplikace).
+   - Zvolte vygenerování / stažení APK (pro instalaci do auta stačí Debug APK).
+
+   Možnost B (pokud tlačítko pro stažení APK nefunguje):
+   - Exportujte projekt jako ZIP (nebo odešlete na GitHub).
+   - Otevřete složku projektu v Android Studio na počítači
+     a zvolte: Build -> Generate App Bundles or APKs -> Generate APKs.
+   - Nebo v příkazovém řádku spusťte:
+       ./gradlew :app:assembleDebug   (macOS / Linux)
+       gradlew.bat :app:assembleDebug (Windows)
+   - Hotový soubor najdete zde:
+       app/build/outputs/apk/debug/app-debug.apk
+
+2) PŘÍPRAVA USB FLASH DISKU
+   - Naformátujte USB flash disk na systém FAT32 (většina rádií Podofo
+     nečte NTFS ani exFAT).
+   - Zkopírujte soubor app-debug.apk přímo do hlavní složky flash disku
+     (můžete ho přejmenovat na OctaHUD.apk).
+
+3) INSTALACE V AUTORÁDIU PODOFO
+   - Zapojte flash disk do USB portu rádia.
+   - Otevřete v rádiu aplikaci Správce souborů (File Manager / ES File Explorer).
+   - Vyberte USB disk -> klepněte na OctaHUD.apk.
+   - Pokud se zobrazí upozornění na zabezpečení, povolte "Neznámé zdroje"
+     (Install unknown apps) pro Správce souborů.
+   - Dokončete instalaci, spusťte OctaHUD a povolte oprávnění pro GPS,
+     mikrofon a Bluetooth.

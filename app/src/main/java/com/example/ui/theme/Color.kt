@@ -1,0 +1,57 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Primary Deep Navy theme (default per user request: "motiv třeba tmave modry")
+val NavyBgDeep = Color(0xFF030A16)
+val NavyBgSurface = Color(0xFF081428)
+val NavyPanel = Color(0xCC0B1C36)
+val NavyPanelBorder = Color(0xFF1B4570)
+val NavyPrimary = Color(0xFF2EC8FF)
+val NavySecondary = Color(0xFF4F8DFF)
+val NavyTertiary = Color(0xFF6EF5D8)
+val NavyOnDark = Color(0xFFEAF4FF)
+val NavyMuted = Color(0xFF7FA3C7)
+
+// Day Mode Deep Navy Crisp (high legibility in daylight)
+val NavyDayBg = Color(0xFFEAF2FA)
+val NavyDaySurface = Color(0xFFF6FAFF)
+val NavyDayPanel = Color(0xE8FFFFFF)
+val NavyDayBorder = Color(0xFFB5CCE3)
+val NavyDayPrimary = Color(0xFF0064A6)
+val NavyDaySecondary = Color(0xFF1B4F9C)
+val NavyDayText = Color(0xFF081B31)
+val NavyDayMuted = Color(0xFF436080)
+
+// Holo Cyan theme (matches attached Octavia hologram videos)
+val HoloBgDeep = Color(0xFF020B0F)
+val HoloBgSurface = Color(0xFF061B24)
+val HoloPanel = Color(0xCC082430)
+val HoloBorder = Color(0xFF18687C)
+val HoloPrimary = Color(0xFF4CF0FF)
+val HoloSecondary = Color(0xFF00A8CC)
+val HoloTertiary = Color(0xFF7CFFCB)
+
+// Amber Night theme (low eye strain night driving)
+val AmberBgDeep = Color(0xFF0D0804)
+val AmberBgSurface = Color(0xFF1A1008)
+val AmberPanel = Color(0xCC24160A)
+val AmberBorder = Color(0xFF664018)
+val AmberPrimary = Color(0xFFFFAE33)
+val AmberSecondary = Color(0xFFFF7A1A)
+val AmberTertiary = Color(0xFFFFDA7B)
+
+// Skoda Emerald theme (classic Skoda green accent)
+val EmeraldBgDeep = Color(0xFF030D08)
+val EmeraldBgSurface = Color(0xFF071E14)
+val EmeraldPanel = Color(0xCC0B281B)
+val EmeraldBorder = Color(0xFF1A6141)
+val EmeraldPrimary = Color(0xFF3BF08A)
+val EmeraldSecondary = Color(0xFF00C86B)
+val EmeraldTertiary = Color(0xFF91FFCE)
+
+// Status semantic colors
+val StatusConnected = Color(0xFF2EE58B)
+val StatusWarning = Color(0xFFFFB533)
+val StatusAlert = Color(0xFFFF4D5A)
+val StatusInfo = Color(0xFF39C8FF)

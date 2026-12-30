@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">OctaHUD</string>
+    <string name="cd_car_model">3D hologram Škoda Octavia</string>
+    <string name="cd_music_hub">Ovládání hudby a rádia Podofo</string>
+    <string name="cd_ai_tessa">AI asistentka Tessa</string>
+    <string name="cd_radio_bar">Otevřít detailní ovládání rádia</string>
+    <string name="cd_day_night">Přepnout denní a noční režim</string>
+    <string name="cd_settings">Nastavení launcheru</string>
+    <string name="cd_prev_track">Předchozí skladba nebo stanice</string>
+    <string name="cd_play_pause">Přehrát nebo pozastavit</string>
+    <string name="cd_next_track">Další skladba nebo stanice</string>
+    <string name="cd_vol_down">Snížit hlasitost</string>
+    <string name="cd_vol_up">Zvýšit hlasitost</string>
+    <string name="cd_mic_trigger">Aktivovat hlasovou asistentku Tessa</string>
+    <string name="cd_close">Zavřít</string>
+</resources>
